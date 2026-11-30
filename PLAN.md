@@ -59,7 +59,7 @@ brands/<name>/
 ## Repo layout
 
 ```
-clear-pages/
+no-slop/
   .claude-plugin/marketplace.json
   plugins/clear-pages/
     .claude-plugin/plugin.json
@@ -91,11 +91,11 @@ clear-pages/
 | **3. Messages** | Write `messages.md`: bottom line first, compare every number, no headers on short posts. | 5 sample messages pass the checklist |
 | **4. Pack loading** | Add the lookup order and the precedence list. Test with one outside pack. | Same prompt, two packs, two correct looks |
 | **5. Evals** | One prompt per form, plus 2 fix-this prompts. Screenshot at 1440px and 400px. | Every eval passes the checklist, nothing overflows |
-| **6. Install + share** | Plugin marketplace files. README with install steps. | `claude plugin marketplace add torimeglio/clear-pages` works |
+| **6. Install + share** | Plugin marketplace files. README with install steps. | `claude plugin marketplace add torimeglio/no-slop` works |
 
 ## Open questions
 
-- **Name.** "clear-pages" is a working name.
+- **Name.** Repo is "no-slop"; the skill inside is still named "noslop" to match grenade.
 - **Public or private.** Starts private. Going public is fine under MIT as long as no company pack is committed here.
 - **Neutral look.** Keep a Claude-like look as the neutral default (familiar), or a plainer one?
 
