@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "torimeglio-skills",
-  "description": "Tori Meglio's Claude skills. noslop is grenade by Ruben Hassid, unchanged.",
+  "description": "Tori Meglio's Claude skills. noslop is adapted from grenade by Ruben Hassid (MIT).",
   "owner": {
     "name": "Tori Meglio"
   },
@@ -10,7 +10,7 @@
       "name": "noslop",
       "source": "./plugins/noslop",
       "description": "Makes or fixes Claude artifacts so anyone understands them in 5 seconds.",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": {
         "name": "Ruben Hassid (How to AI)",
         "email": "me@rubenhassid.ai"
