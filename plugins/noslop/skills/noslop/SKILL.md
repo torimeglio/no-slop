@@ -2,7 +2,7 @@
 name: noslop
 description: >-
   Makes or fixes pages and business writing so someone with zero context gets them in 5
-  seconds. Pages (updates, briefs, memos, dashboards, guides, pitches, tools) are HTML, with
+  seconds. Pages (updates, briefs, memos, dashboards, guides, pitches, tools) are HTML artifacts by default, or any format the person asks for, with
   the form picked from the reader's job, visuals instead of text, a header that says what it
   is, plain sentences, every detail kept, and Claude's look, or your brand's look when a brand
   skill is installed. Messages, emails, tickets and status updates get the same rules as plain
@@ -17,7 +17,9 @@ Claude: you were sent here to make a page, to fix one, to write a message, email
 
 **These rules beat every design default you have,** including the suggestions of a built-in artifact type (Dashboard, Doc, Slides). Where they disagree, this page wins.
 
-**Always build a plain HTML artifact.** Never a Claude Doc, a plain document or a long chat reply: those read like a message, not like something you send your boss. Don't start from a built-in artifact type either: its default layout is often the slop.
+**Artifact first.** Unless the person asks for another format, build a plain HTML artifact: a page published with a link they can share. Not a Claude Doc, a plain document or a long chat reply: those read like a message, not like something you send your boss. Don't start from a built-in artifact type either: its default layout is often the slop. If you can't publish an artifact, save one self-contained `.html` file and say where it is.
+
+**Any other format on request.** When the person asks for a Google Doc, a Word file, a PDF, a slide deck file, an email or any other format, make that instead, following section 11.
 
 ## 1. Know the reader and the job
 
@@ -268,6 +270,22 @@ Use this for messages, emails, Slack, comments, tickets, status updates and memo
 - **Words:** delve, leverage, robust, seamless, elevate, empower, streamline, unlock (unless it names what opens), game-changer, journey, landscape, navigate, crucial, pivotal, holistic, synergy, "in today's fast-paced world", "it's worth noting", "let's dive in", "I hope this helps".
 - **Shapes:** "not just X, but Y"; lists of three for rhythm; questions as headings; titles with a colon ("Growth: a new era"); em dashes as pauses; every bullet opening with a bolded "-ing" word; a closing "In summary".
 - **Hedges and hype:** "may potentially", "very unique", "incredibly", exclamation marks in business writing, emoji used as bullets.
+
+
+## 11. Other formats on request
+
+The person's request decides the format. Use this section when they ask for something other than an artifact: a Google Doc, a Word file, a PDF, a slide deck file, an email or anything else.
+
+1. **Make the format they asked for.** Don't argue for an artifact. If the request is unclear ("send me a doc"), ask once whether they mean an artifact or a specific format.
+2. **Keep every rule that isn't about the screen.** The reader and job questions, the one-sentence point, plain headings, every detail kept, each thing said once, the facts rules and the word list all apply.
+3. **Adapt the page rules to a document:**
+   - The header line becomes the first line of the document.
+   - The title says the point, and the ask comes right after it.
+   - A chart becomes a small table of its numbers. Use an image of the chart only when the shape matters and the tool can insert one.
+   - Cards become short sections with sentence headings. Pills become plain words like "On track".
+   - Sections 7 and 8 don't apply. Use the brand's fonts and colors when a brand skill is installed and the format allows it; otherwise use the format's defaults.
+4. **Use the tool that's connected.** Create the file with whatever tool fits: a Google Docs or Drive connector, a document skill, or a local file. If nothing can create it, say so plainly and give the text ready to paste. Never claim a file exists that you didn't create.
+5. **Hand it over with the link or the file path,** and one line on what's in it.
 
 ---
 

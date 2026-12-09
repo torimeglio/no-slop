@@ -1,6 +1,6 @@
 # no-slop
 
-**A Claude skill that turns your notes into pages and messages people understand in five seconds.**
+**A Claude skill that turns your notes into pages, documents and messages people understand in five seconds.**
 
 You tell Claude what it's about and who will read it. Claude picks the right format for that reader, puts the point and the ask at the top, shows numbers as charts instead of paragraphs, and checks the result before handing it over.
 
@@ -48,10 +48,16 @@ No GitHub account needed.
 
 ## Use it
 
-For a page:
+For a page (you get an artifact: a private link you can share):
 
 ```
-Make an HTML page about [TOPIC] for [WHO WILL READ IT]. Use the noslop skill.
+Make an artifact about [TOPIC] for [WHO WILL READ IT]. Use the noslop skill.
+```
+
+For another format, name it:
+
+```
+Make a Google Doc about [TOPIC] for [WHO WILL READ IT]. Use the noslop skill.
 ```
 
 To fix a page or a draft:
@@ -66,7 +72,7 @@ For a message, email or ticket:
 Write a Slack message to [WHO] about [TOPIC]. Use the noslop skill.
 ```
 
-Say "HTML page" when you want a page. Otherwise Claude may write a plain document instead.
+noslop makes an artifact unless you ask for something else. Ask for a Google Doc, a Word file, a PDF or an email and it makes that, with the same rules. For a Google Doc, your Claude needs a Google Docs or Drive connection; without one, Claude gives you the text to paste.
 
 ## Use it with your brand
 

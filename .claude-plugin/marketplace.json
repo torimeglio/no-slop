@@ -10,7 +10,7 @@
       "name": "noslop",
       "source": "./plugins/noslop",
       "description": "Makes or fixes pages and business writing so anyone understands them in 5 seconds.",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "author": {
         "name": "Tori Meglio"
       },
