@@ -66,6 +66,12 @@ To fix a page or a draft:
 Fix this page. Use the noslop skill.
 ```
 
+For a website (charts that react, a passcode to open it; needs free GitHub and Vercel accounts):
+
+```
+Make a website about [TOPIC] for [WHO WILL READ IT]. Use the noslop skill, the web version.
+```
+
 For a message, email or ticket:
 
 ```
@@ -88,11 +94,7 @@ If you also have a **brand skill** installed (a skill that owns your company's c
 
 noslop is adapted from [**grenade**](https://github.com/rubenhassid1/grenade) by **Ruben Hassid** ([How to AI](https://ruben.substack.com)), shared under the MIT license. grenade credits [**unslop**](https://github.com/heydamir/unslop) by **Damir Sokolovsky** for three of its ideas.
 
-What changed from grenade: the brand-skill hook, a section for messages, emails and tickets, a step-by-step way of working, before-and-after examples, and rules on facts and on words that make writing read as machine-made.
-
-- Ruben's original README: [`credits/grenade-README.md`](credits/grenade-README.md)
-- Ruben's license: [`LICENSE.upstream`](LICENSE.upstream)
-- The November 2026 plan for this repo: [`credits/2026-11-plan.md`](credits/2026-11-plan.md)
+What noslop adds to grenade: artifact first with any other format on request, the brand-skill hook, a section for messages, emails and tickets, a step-by-step way of working, before-and-after examples, and rules on facts and on words that make writing read as machine-made. Ruben's license is in [`LICENSE.upstream`](LICENSE.upstream).
 
 ## License
 
