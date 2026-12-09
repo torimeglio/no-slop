@@ -24,7 +24,17 @@ In Claude Code:
 /plugin install noslop@torimeglio-skills
 ```
 
-The repo is private, so GitHub needs to be signed in on that machine (`gh auth login`).
+No GitHub account needed.
+
+To update later:
+
+```
+/plugin marketplace update torimeglio-skills
+```
+
+## With your brand
+
+On its own, noslop pages use Claude's look. If you also have a brand skill installed (one that owns your company's colors, fonts and logo), noslop uses that look instead and keeps all its other rules. If you have a voice or copy skill, noslop follows it for the words.
 
 ## Use it
 

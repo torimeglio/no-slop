@@ -4,7 +4,8 @@ description: >-
   Makes or fixes Claude artifacts (updates, briefs, memos, dashboards, guides, pitches,
   tools) so someone with zero context gets them in 5 seconds: always HTML, the form picked
   from the reader's job, visuals instead of text, a header that says what it is, plain
-  sentences, every detail kept, and Claude's own look. Use whenever you make an artifact or
+  sentences, every detail kept, and Claude's own look, or your brand's look when a brand
+  skill is installed. Use whenever you make an artifact or
   page someone else will read, when asked to fix, clean up or deslop one, or
   for the web version (React site on GitHub and Vercel behind a passcode).
 ---
@@ -53,7 +54,7 @@ When a job mixes two, lead with the main one.
 3. **Normal sentences.** Write every title, heading and label the way you'd say it to a colleague: "4 candidates have no interview date yet", not "Waiting with no date". No clever, punchy or poetic phrases. No subtitle under each heading: no description line under a chapter or section title, and no small label above it that repeats the title. Status tags only when items differ: once everything is "Decided", drop the tags.
 4. **Simple is not empty.** Use simple words, but keep every detail the reader needs to act: amounts, limits, dates, names, who approves, exceptions, examples, links. A guide lets someone do the whole thing without asking anyone. A policy or a process shows its owner, its start date and who to ask. Every number that changed says what it's compared to, in a short tag: "+$1,043 vs September", never "+$1,043". Detail the reader needs, but not at first glance, goes one click away (a row that opens, or a tab on a dashboard): kept, but never on the first screen.
 5. **No walls of text, no subtext.** 2 lines per paragraph at most. 10 words per table cell at most. More than 6 rows of sentences? Split them into cards by topic. Bold the word that matters in each line. Each thing gets one label, never a label plus a note: no caption under a number, no helper line under a card title or a heading. If it needs the note to make sense, change the label. Small grey text is still text: legends, roles, owner and date lines under items. Keep only what the reader acts on.
-6. **Look like Claude.** People already know Claude's look, so a new one makes them work. Use the style kit below: Claude's colors, its 2 fonts, its cards and its buttons. Claude's clay is the only accent, for the main button and the one thing to look at. Green, red and amber only mean good, bad and watch.
+6. **Look like Claude, or like your brand.** People already know Claude's look, so a new one makes them work. Use the style kit below: Claude's colors, its 2 fonts, its cards and its buttons. Claude's clay is the only accent, for the main button and the one thing to look at. Green, red and amber only mean good, bad and watch. **If a brand skill is installed** (a skill that owns a company's colors, fonts and logo), use its look instead, as section 7 explains.
 7. **One place to start.** The biggest thing on the screen is the most important thing. The eye knows where to go first, second, third. Never one long scroll. A report, a decision page or a proposal fits about 2 screens and reads top to bottom, with no tabs: if it doesn't fit, cut more. Tabs belong only on a dashboard or a reference page, for reference detail. **Hard limits on every page:** at most 4 sections under the first screen, at most 5 items in a card or a list, at most 1 table. More than that? Keep what the reader acts on this week, and cut the rest. A guide uses steps; a pitch uses slides. These are defaults, not walls: a reference guide meant for handoff covers everything, and any page can go over when the job truly needs it. Either way, stay brief. Each item is as short as it can be; never long items on top of many items.
 8. **The first screen stands alone.** Someone who reads only what shows before scrolling knows what this is, the point, the 2 or 3 reasons behind it, and what to do. It holds the header line, the title, the ask, and one main visual or at most 4 numbers, with the reasons as short labeled items. Aim for 50 to 120 words on it, the header line not counted. Under 50 usually means you hid the reasons; over 120 means walls of text. Never stretch it to the window's height or pad it with empty space: it ends where its content ends. Only a cheat sheet, made for looking things up, can hold more.
 9. **Cut, don't hide.** Moving text into a tab or a row that opens is not cutting it. Only reference detail goes one click away: the full table, the FAQ, the method. The reasons, the risks that change the answer, the owner and the next step stay in view.
@@ -126,7 +127,7 @@ Read it as the person from step 1, with zero context:
 - Read every heading out loud. Is it a normal sentence?
 - Is every detail there that they need to act without asking anyone?
 - Does every change say what it's compared to?
-- Does it look like Claude?
+- Does it look like Claude, or like the installed brand?
 - Could they forward it to their own boss without explaining anything?
 
 If any answer is no, fix it first.
@@ -134,6 +135,10 @@ If any answer is no, fix it first.
 ## 7. Style kit
 
 Start every page from this. Add only what the page needs.
+
+**When a brand skill is installed, it replaces this kit.** Read that skill's tokens and components, and fill the same roles with the brand's values: the one accent, the fonts, the ground and text colors, the good, bad and watch colors, chart colors, icons, the main button and the real logo. Keep the 5 sizes and every other rule on this page. When a voice or copy skill is installed, its words and names win over yours.
+
+With no brand skill installed, use this kit:
 
 - **Fonts:** serif for the title and section headings, like Claude's greeting. Sans for everything else.
 - **Sizes:** only 5. 40px big numbers, 32px title, 22px section headings, 16px text, 13px labels.
@@ -178,7 +183,7 @@ Use this when they ask for a website, the web version, or to put the page on Git
 
 **The stack.** Vite, React, TypeScript, Tailwind CSS and shadcn/ui (cards, tabs, buttons, badges, tooltips, dialogs). Charts with Recharts, through shadcn's chart component. Motion for movement. Icons from lucide-react. Nothing paid, no API keys.
 
-**Same look.** Put the style kit into the shadcn theme: clay as the primary color, the serif for titles, the same 5 text sizes, the same dark mode. It must still look like Claude.
+**Same look.** Put the style kit into the shadcn theme: clay as the primary color, the serif for titles, the same 5 text sizes, the same dark mode. It must still look like Claude, or like the installed brand.
 
 **What the libraries are for.** Only what helps the reader:
 
