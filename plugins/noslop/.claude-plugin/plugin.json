@@ -1,10 +1,17 @@
 {
   "name": "noslop",
-  "version": "1.7.0",
-  "description": "Makes or fixes Claude artifacts so anyone understands them in 5 seconds.",
-  "author": { "name": "Ruben Hassid (How to AI)", "email": "me@rubenhassid.ai" },
-  "homepage": "https://github.com/rubenhassid1/grenade",
-  "repository": "https://github.com/rubenhassid1/grenade",
+  "version": "1.8.0",
+  "description": "Makes or fixes pages and business writing so anyone understands them in 5 seconds. Adapted from grenade by Ruben Hassid (MIT).",
+  "author": {
+    "name": "Tori Meglio"
+  },
+  "homepage": "https://github.com/torimeglio/no-slop",
+  "repository": "https://github.com/torimeglio/no-slop",
   "license": "MIT",
-  "keywords": ["artifacts", "design", "writing", "slop"]
+  "keywords": [
+    "artifacts",
+    "design",
+    "writing",
+    "slop"
+  ]
 }

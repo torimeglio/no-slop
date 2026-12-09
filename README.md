@@ -1,23 +1,35 @@
 # no-slop
 
-My Claude skill for pages people understand in five seconds.
+**A Claude skill that turns your notes into pages and messages people understand in five seconds.**
 
-Give Claude your notes and say who will read the page. It builds the right kind of page for that reader: an update, a decision memo, a dashboard, a step-by-step guide, slides, a small tool or a cheat sheet. Give it a messy page and it rebuilds it.
+You tell Claude what it's about and who will read it. Claude picks the right format for that reader, puts the point and the ask at the top, shows numbers as charts instead of paragraphs, and checks the result before handing it over.
 
-## What it does
-
-| Step | What Claude does |
+| Without noslop | With noslop |
 |---|---|
-| **Starts with the reader** | Asks who reads it, what they need to do next, and whether they'll come back to it |
-| **Picks the form** | Uses a decision page for decisions, a report for updates, a guide for steps. Never one template for everything |
-| **Shows instead of tells** | Uses numbers, charts, timelines and cards. Words only label them |
-| **Puts the point first** | The first screen covers what this is, who it's from, the point and the ask |
-| **Keeps the detail** | Keeps every amount, date, owner and exception the reader needs to act |
-| **Checks before sharing** | Runs a checklist for walls of text, repeated numbers, clever headings and layouts that break on a phone |
+| A long scroll of paragraphs and bullet points | The point, the reasons and the ask on the first screen |
+| The same template for every kind of page | A format that fits the job: an update, a decision, a guide, a dashboard |
+| Vague headings like "Overview" or "The road ahead" | Headings that say something: "We hired 6 of 9 roles" |
+| "+12%" with nothing to compare it to | "+12% vs September" |
+| Messages that open with "Hi team, quick update…" | The point and the ask in the first line |
 
-## Install
+## What you can ask for
 
-In Claude Code:
+| You need to… | Claude builds |
+|---|---|
+| Get a decision | A decision page: the ask on top, options side by side, the recommended one marked |
+| Share an update | A report: the 3 or 4 numbers that matter, one chart, then what happened |
+| Track something | A dashboard: numbers on top, status in color |
+| Explain a process | A step-by-step guide, one step per screen |
+| Pitch an idea | Slides: one idea and one visual per slide, ending with the ask |
+| Let people work something out | A small tool: inputs on the left, the answer on the right |
+| Give people something to keep | A one-page cheat sheet |
+| Send a message, email or ticket | Plain text: the point first, short, with exact numbers and dates |
+
+It also fixes pages and drafts you already have.
+
+## Install it
+
+In Claude Code, run:
 
 ```
 /plugin marketplace add torimeglio/no-slop
@@ -26,36 +38,56 @@ In Claude Code:
 
 No GitHub account needed.
 
-To update later:
+**To get updates later:**
 
 ```
 /plugin marketplace update torimeglio-skills
 ```
 
-## With your brand
-
-On its own, noslop pages use Claude's look. If you also have a brand skill installed (one that owns your company's colors, fonts and logo), noslop uses that look instead and keeps all its other rules. If you have a voice or copy skill, noslop follows it for the words.
+**Using claude.ai instead?** Download the [`plugins/noslop/skills/noslop`](plugins/noslop/skills/noslop) folder as a zip, then upload it in claude.ai under Settings → Capabilities → Skills. That copy doesn't update itself, so download it again when the skill changes.
 
 ## Use it
+
+For a page:
 
 ```
 Make an HTML page about [TOPIC] for [WHO WILL READ IT]. Use the noslop skill.
 ```
 
+To fix a page or a draft:
+
 ```
 Fix this page. Use the noslop skill.
 ```
 
-Say "HTML page", or Claude may write a plain doc instead.
+For a message, email or ticket:
 
-## Examples
+```
+Write a Slack message to [WHO] about [TOPIC]. Use the noslop skill.
+```
 
-[examples/](examples/) has one sample page for each form, plus a messy dashboard and its fixed version. Download one and open it in a browser.
+Say "HTML page" when you want a page. Otherwise Claude may write a plain document instead.
 
-## What's next
+## Use it with your brand
 
-A version where the look and language can be swapped for any brand. See [PLAN.md](PLAN.md).
+On its own, noslop pages look like Claude: white pages, a serif for titles, one orange accent.
+
+If you also have a **brand skill** installed (a skill that owns your company's colors, fonts and logo), noslop uses that look instead, and keeps all its other rules. If you have a **voice or copy skill**, noslop follows it for the words. You don't need to set anything up: having both installed is enough.
+
+## See examples
+
+[`examples/`](examples/) has one sample page for each format, plus a messy dashboard and its fixed version. They were made by Ruben Hassid for a made-up company. Download one and open it in a browser, or [see them online on Ruben's site](https://rubenhassid1.github.io/grenade/examples/decision-page.html).
 
 ## Credit
 
-Built on [grenade](https://github.com/rubenhassid1/grenade) by Ruben Hassid, under the MIT license. His original README is in [GRENADE-README.md](GRENADE-README.md).
+noslop is adapted from [**grenade**](https://github.com/rubenhassid1/grenade) by **Ruben Hassid** ([How to AI](https://ruben.substack.com)), shared under the MIT license. grenade credits [**unslop**](https://github.com/heydamir/unslop) by **Damir Sokolovsky** for three of its ideas.
+
+What changed from grenade: the brand-skill hook, a section for messages, emails and tickets, a step-by-step way of working, before-and-after examples, and rules on facts and on words that make writing read as machine-made.
+
+- Ruben's original README: [`credits/grenade-README.md`](credits/grenade-README.md)
+- Ruben's license: [`LICENSE.upstream`](LICENSE.upstream)
+- The November 2026 plan for this repo: [`credits/2026-11-plan.md`](credits/2026-11-plan.md)
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). Maintained by Tori Meglio.

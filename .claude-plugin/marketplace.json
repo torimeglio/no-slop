@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "torimeglio-skills",
-  "description": "Tori Meglio's Claude skills. noslop is adapted from grenade by Ruben Hassid (MIT).",
+  "description": "Tori Meglio's Claude skills. noslop is adapted from grenade by Ruben Hassid (MIT), which credits unslop by Damir Sokolovsky.",
   "owner": {
     "name": "Tori Meglio"
   },
@@ -9,14 +9,13 @@
     {
       "name": "noslop",
       "source": "./plugins/noslop",
-      "description": "Makes or fixes Claude artifacts so anyone understands them in 5 seconds.",
-      "version": "1.7.0",
+      "description": "Makes or fixes pages and business writing so anyone understands them in 5 seconds.",
+      "version": "1.8.0",
       "author": {
-        "name": "Ruben Hassid (How to AI)",
-        "email": "me@rubenhassid.ai"
+        "name": "Tori Meglio"
       },
-      "homepage": "https://github.com/rubenhassid1/grenade",
-      "repository": "https://github.com/rubenhassid1/grenade",
+      "homepage": "https://github.com/torimeglio/no-slop",
+      "repository": "https://github.com/torimeglio/no-slop",
       "license": "MIT",
       "category": "productivity",
       "keywords": [

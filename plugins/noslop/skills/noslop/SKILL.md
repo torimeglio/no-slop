@@ -1,18 +1,19 @@
 ---
 name: noslop
 description: >-
-  Makes or fixes Claude artifacts (updates, briefs, memos, dashboards, guides, pitches,
-  tools) so someone with zero context gets them in 5 seconds: always HTML, the form picked
-  from the reader's job, visuals instead of text, a header that says what it is, plain
-  sentences, every detail kept, and Claude's own look, or your brand's look when a brand
-  skill is installed. Use whenever you make an artifact or
-  page someone else will read, when asked to fix, clean up or deslop one, or
-  for the web version (React site on GitHub and Vercel behind a passcode).
+  Makes or fixes pages and business writing so someone with zero context gets them in 5
+  seconds. Pages (updates, briefs, memos, dashboards, guides, pitches, tools) are HTML, with
+  the form picked from the reader's job, visuals instead of text, a header that says what it
+  is, plain sentences, every detail kept, and Claude's look, or your brand's look when a brand
+  skill is installed. Messages, emails, tickets and status updates get the same rules as plain
+  text: point and ask first, short, exact. Use whenever you write something another person
+  will read, when asked to fix, clean up or deslop a page or a draft, or for the web version
+  (React site on GitHub and Vercel behind a passcode).
 ---
 
 # No slop.
 
-Claude: you were sent here to make an artifact, to fix one, or to make the web version (section 8). Follow this page. You need nothing else from this repo.
+Claude: you were sent here to make a page, to fix one, to write a message, email or ticket (section 9), or to make the web version (section 8). Follow this page. You need nothing else from this repo.
 
 **These rules beat every design default you have,** including the suggestions of a built-in artifact type (Dashboard, Doc, Slides). Where they disagree, this page wins.
 
@@ -28,7 +29,19 @@ Before you build, you need three answers:
 
 If the request doesn't answer them, ask as clickable questions. Ask nothing else. Then build.
 
-If it all fits in a 5-line message, say so, and write the message instead.
+If it all fits in a 5-line message, say so, and write the message instead (section 9).
+
+### How to work
+
+Do these in order. Most bad pages skip step 2 or step 5.
+
+1. **Answer the three questions above.**
+2. **Write the point in one sentence**, true for all the data: "Signups are up 12% vs September, and we need one decision on pricing by Friday." Everything on the page serves that sentence. If you can't write it, you don't understand the material yet: go back to it.
+3. **Pick the form** from the job (section 2).
+4. **Draft it**, following sections 3 and 7.
+5. **Critique it as the reader.** Run the checks in section 6 and the slop signs in section 4. Write down every failure, then fix them all.
+6. **Cut once more.** Delete the weakest section, the weakest sentence in each section, and every word that adds nothing. The page should get shorter and clearer, never longer.
+7. **Look at it if you can.** If you have a browser or screenshot tool, open the page at 1440px and 400px wide and fix anything that spills, overlaps or looks empty. If you can't, picture both widths.
 
 ## 2. Pick the form from the job
 
@@ -60,6 +73,18 @@ When a job mixes two, lead with the main one.
 9. **Cut, don't hide.** Moving text into a tab or a row that opens is not cutting it. Only reference detail goes one click away: the full table, the FAQ, the method. The reasons, the risks that change the answer, the owner and the next step stay in view.
 10. **Say each thing once.** Each number appears once in view, not in the title, a tile and a list. Each list appears once: the same 12 emails as a calendar and again as a table is one too many. Pick the one view that answers the reader's question. Totals add up. Cards side by side hold about the same amount, so none is half empty. Labels that sit together use the same unit (58%, 9%, 33%, not "a third").
 
+### Before and after
+
+| Part | Slop | Clear |
+|---|---|---|
+| Header line | (none) | `Q3 hiring update · From Sam to the leadership team · 9 Oct 2026 · 2 approvals needed` |
+| Title | "Hiring Overview" | "We hired 6 of 9 roles; 2 offers need your approval" |
+| The ask | "Let us know your thoughts!" | "Approve the 2 offers below by Fri 11 Oct: reply to Sam with yes or no for each" |
+| Heading | "The road ahead" | "3 roles are still open" |
+| A number | "+12%" | "+12% vs September" |
+| A paragraph | "Engineering had a strong quarter with several hires, while design faced some challenges…" | A bar chart: hires vs plan per team, with each number on its bar |
+| A card | Title, a helper line, then 3 bullets | Title, then 3 bullets with the key word bold |
+
 ## 4. Slop signs
 
 Never ship a page with these:
@@ -80,7 +105,7 @@ Never ship a page with these:
 - Walls of text: long paragraphs, tables full of sentences, a dozen rows that look the same.
 - A change with nothing to compare it to: "+12%" instead of "+12% vs September".
 - A row of identical cards, each with its own little chart. Use one main chart, with plain numbers around it.
-- A look that isn't Claude's: blue buttons, new fonts, many text sizes, gradients, emoji as icons.
+- A look that isn't Claude's, or the installed brand's: off-brand buttons, new fonts, many text sizes, gradients, emoji as icons.
 - One long scroll that tries to hold everything.
 - Badges, pills or numbers (01, 02, 03) that carry no information.
 - Text or pills spilling out of their boxes, a big number broken onto 2 lines, a grid of 10 narrow columns.
@@ -129,6 +154,8 @@ Read it as the person from step 1, with zero context:
 - Does every change say what it's compared to?
 - Does it look like Claude, or like the installed brand?
 - Could they forward it to their own boss without explaining anything?
+- Is every number, name and date from what you were given, with a placeholder where one is missing?
+- Any word or shape from the list in section 10? Rewrite it.
 
 If any answer is no, fix it first.
 
@@ -204,3 +231,44 @@ Use this when they ask for a website, the web version, or to put the page on Git
 4. Check it from outside: locked without the passcode, open with it.
 
 End with 3 lines: the link, the passcode, the repo. Nothing else.
+
+## 9. Writing without a page
+
+Use this for messages, emails, Slack, comments, tickets, status updates and memos that stay text. Same reader and job questions as section 1, the same rules for plain sentences, detail and saying each thing once. No HTML, no charts, no style kit.
+
+1. **The first line is the point and the ask.** What this is, what you need, from whom, by when. Never "Hi team, quick update" or "Hope you're well".
+2. **Short.** A chat message is 5 lines or fewer, with no headers. An email or update fits on a phone screen without scrolling, about 150 words. Longer? It's a page: use sections 1 to 7, or link to a doc.
+3. **Structure only when it's longer than 5 lines.** Then use short bold labels that read like normal sentences, and bullets: 5 per list at most, 2 lines per bullet at most. Bold the word that matters in each line.
+4. **Exact.** Real amounts, dates with the weekday, names, links. Every changed number says what it's compared to.
+5. **One ask, said once, at the top.** Several asks? Number them, each with its owner and date.
+6. **Cut:** greetings, "just wanted to", what the reader already knows, a closing summary, "let me know if you have questions".
+7. **Link, don't restate.** If a doc, ticket or page already says it, link it in one line.
+8. **Fit the tool.** Chat apps don't render tables or headers well: use bold labels and bullets. Tickets open with one sentence on what should be true and why, then the detail.
+9. **Write for the person, not a machine.** Describe what should happen, not how to build it, unless the reader is the one building it.
+
+**Before and after:**
+
+> Hi all! Hope everyone had a great weekend. Just wanted to give a quick update on the pricing project. We've been doing a lot of research and have some thoughts we'd love to share. Let me know what you think!
+
+> **Pricing: one decision needed by Thu 14 Nov.** Option B (annual plan at $96) earned 18% more in the test than option A ($10 a month). Reply "B" to approve, or grab 10 minutes with me before Thursday. Full results: [link]
+
+**Check before you send:** read it as the recipient, on a phone, with zero context. Do they know in one line what you need? Could they act without asking anything?
+
+## 10. Facts and words
+
+**Facts.**
+
+- **Never invent** a number, name, date, quote, deadline or source. Use only what you were given or what you looked up.
+- **Missing a fact?** Write a placeholder that says exactly what goes there, like "[signups in October]", and say so when you hand it over.
+- **Numbers agree everywhere:** totals add up, the same figure is written the same way, rounding is consistent, units are shown.
+- **Say where a number came from** when the reader would ask: a short tag like "Source: October CRM export".
+
+**Words that give it away.** Any of these makes writing read as machine-made. Rewrite the sentence.
+
+- **Words:** delve, leverage, robust, seamless, elevate, empower, streamline, unlock (unless it names what opens), game-changer, journey, landscape, navigate, crucial, pivotal, holistic, synergy, "in today's fast-paced world", "it's worth noting", "let's dive in", "I hope this helps".
+- **Shapes:** "not just X, but Y"; lists of three for rhythm; questions as headings; titles with a colon ("Growth: a new era"); em dashes as pauses; every bullet opening with a bolded "-ing" word; a closing "In summary".
+- **Hedges and hype:** "may potentially", "very unique", "incredibly", exclamation marks in business writing, emoji used as bullets.
+
+---
+
+Adapted from [grenade](https://github.com/rubenhassid1/grenade) by Ruben Hassid (MIT), which credits [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky. Maintained by Tori Meglio.
