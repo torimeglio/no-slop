@@ -44,6 +44,16 @@ No GitHub account needed.
 /plugin marketplace update torimeglio-skills
 ```
 
+**Using Claude in VS Code?** The `/plugin` commands don't run in VS Code's chat. Open a terminal in VS Code (Terminal → New Terminal) and paste:
+
+```
+CLAUDE=$(ls -d ~/.vscode/extensions/anthropic.claude-code-*/resources/native-binary/claude | sort -V | tail -1)
+"$CLAUDE" plugin marketplace add torimeglio/no-slop
+"$CLAUDE" plugin install noslop@torimeglio-skills
+```
+
+Then open a new Claude chat. To update later, run the first line, then `"$CLAUDE" plugin marketplace update torimeglio-skills`. These steps are for Mac and Linux.
+
 **Using claude.ai instead?** Download the [`plugins/noslop/skills/noslop`](plugins/noslop/skills/noslop) folder as a zip, then upload it in claude.ai under Settings → Capabilities → Skills. That copy doesn't update itself, so download it again when the skill changes.
 
 ## Use it
